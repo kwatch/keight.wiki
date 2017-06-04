@@ -2,4 +2,4 @@ Welcome to the keight wiki!
 
 ## Tips
 
-* [Editor Settings](https://github.com/kwatch/keight/wiki/Editor-Settings)
+* [Tips: Editor Settings](https://github.com/kwatch/keight/wiki/Tips%3A-Editor-Settings)
