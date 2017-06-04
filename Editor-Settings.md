@@ -4,12 +4,18 @@ If you are Emacs user on MacOSX:
 
 ```elisp
 ;;
-;; Restart dev server and reload browser
+;; Restart dev server, and switch to browser.
 ;;
-(defun restart-dev-server-and-reload-browser ()
+
+(defvar dev-server-pidfile "/tmp/dev_server.pid")
+(defvar dev-server-browser "Firefox")
+;(defvar dev-server-browser "Google Chrome")
+;(defvar dev-server-browser "Safari")
+
+(defun dev-server-restart ()
   (interactive)
-  (let ((pidfile "/tmp/dev_server.pid")
-        (browser "Google Chrome"))
+  (let ((pidfile dev-server-pidfile)
+        (browser dev-server-browser))
     (if (not (file-exists-p pidfile))
         (message "Warning: dev server seems not running.")
       (shell-command (format "kill -QUIT `cat %s`" pidfile))
@@ -17,8 +23,8 @@ If you are Emacs user on MacOSX:
                                 activate
                                end tell" browser)))))
 
-(global-set-key "\C-x\C-j" 'restart-dev-server-and-reload-browser)
-;(global-set-key [?\C-;] 'restart-dev-server-and-reload-browser)
+(global-set-key "\C-x\C-j" 'dev-server-restart)
+;(global-set-key [?\C-;] 'dev-server-restart)
 ```
 
 ## Vim
