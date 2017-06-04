@@ -8,8 +8,8 @@ If you are Emacs user on MacOSX:
 ;;
 
 (defvar dev-server-pidfile "/tmp/dev_server.pid")
-(defvar dev-server-browser "Firefox")
-;(defvar dev-server-browser "Google Chrome")
+(defvar dev-server-browser "Google Chrome")
+;(defvar dev-server-browser "Firefox")
 ;(defvar dev-server-browser "Safari")
 
 (defun dev-server-restart ()
